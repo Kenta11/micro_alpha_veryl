@@ -121,6 +121,7 @@ module controler #(
     var lb                  : lbus_source_selector_t     ;
     var rb                  : rbus_source_selector_t     ;
     var al                  : alu_operation_t            ;
+    var al_                 : alu_operation_t            ;
     var sh                  : shifter_operation_t        ;
     var sb                  : sb_t                       ;
     var mm                  : mm_t                       ;
@@ -132,20 +133,8 @@ module controler #(
     // logics
     assign c_if.lbus_source_selector = lb;
     assign c_if.rbus_source_selector = rb;
-
-    assign c_if.alu_operation = case al {
-        alu_operation_t::IAL: case c_if.ir[14:12] {
-            3'b000 : alu_operation_t::ADD,
-            3'b001 : alu_operation_t::SUB,
-            3'b010 : alu_operation_t::AND,
-            3'b011 : alu_operation_t::OR,
-            3'b100 : alu_operation_t::XOR,
-            default: alu_operation_t::NOP,
-        },
-        default: al,
-    };
-
-    assign c_if.shifter_operation = sh;
+    assign c_if.alu_operation        = al_;
+    assign c_if.shifter_operation    = sh;
 
     assign c_if.gpr_destination_selector = case phase {
         phase_t::T5: case sb {
@@ -409,27 +398,30 @@ module controler #(
         }
     }
 
-    assign flag_zer = case al {
-        alu_operation_t::ADD, alu_operation_t::SUB, alu_operation_t::AND, alu_operation_t::OR: c_if.abus == CONSTANT_ZERO_40[15:0],
-        default                                                                              : 1'h0,
+    assign flag_zer = case al_ {
+        alu_operation_t::ADD, alu_operation_t::SUB, alu_operation_t::AND, alu_operation_t::OR, alu_operation_t::XOR: c_if.abus == CONSTANT_ZERO_40[15:0],
+        default                                                                                                    : flags[FLAG_INDEX_ZER],
     };
 
-    assign flag_neg = case al {
+    assign flag_neg = case al_ {
         alu_operation_t::ADD, alu_operation_t::SUB: c_if.abus[15],
-        default                                   : 1'h0,
+        default                                   : flags[FLAG_INDEX_NEG],
     };
 
     assign flag_cry = case c_if.shifter_operation {
         shifter_operation_t::LEFT_LOGICALLY, shifter_operation_t::RIGHT_LOGICALLY, shifter_operation_t::LEFT_ARITHMETICALLY, shifter_operation_t::RIGHT_ARITHMETICALLY, shifter_operation_t::EXTENSION: c_if.shifter_cout,
-        default                                                                                                                                                                                       : c_if.alu_cout,
+        default                                                                                                                                                                                       : case al_ {
+            alu_operation_t::ADD, alu_operation_t::SUB: c_if.alu_cout,
+            default                                   : flags[FLAG_INDEX_CRY],
+        },
     };
 
     assign flag_ov = case c_if.shifter_operation {
         shifter_operation_t::LEFT_ARITHMETICALLY: c_if.abus[15] ^ c_if.sbus_msb,
-        default                                 : case al {
+        default                                 : case al_ {
             alu_operation_t::ADD: (c_if.lbus_msb == c_if.rbus_msb) ^ c_if.abus[15],
             alu_operation_t::SUB: (c_if.lbus_msb | (~c_if.rbus_msb) | c_if.abus[15]) | ((~c_if.lbus_msb) | c_if.rbus_msb | (~c_if.abus[15])),
-            default             : 1'h0,
+            default             : flags[FLAG_INDEX_OV],
         },
     };
 
@@ -438,7 +430,7 @@ module controler #(
     assign flag_t = case ex {
         ex_t::ST: 1'h1,
         ex_t::RT: 1'h0,
-        default : 1'h0,
+        default : flags[FLAG_INDEX_T],
     };
 
     assign test = case ts {
@@ -452,4 +444,8 @@ module controler #(
     };
 
     assign {lb, rb, al, sh, sb, mm, sq, ts, ex, lt} = cmdr;
+    assign al_ = case al {
+        alu_operation_t::IAL: c_if.ir[14:12] as alu_operation_t,
+        default: al,
+    };
 }
