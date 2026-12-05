@@ -754,7 +754,7 @@ module tb_datapath;
       `CHECK_EQUAL(c_if.rbus_msb, 1'b1);
       `CHECK_EQUAL(c_if.rbus_lower, 8'h61);
       `CHECK_EQUAL(c_if.abus, 16'hAE61);
-      `CHECK_EQUAL(c_if.sbus_msb, 1'b1);
+      `CHECK_EQUAL(c_if.sbus_msb, 1'b0);
       `CHECK_EQUAL(mm_addr, 16'h0140);
       `CHECK_EQUAL(mm_dout, 16'h0);
       `CHECK_EQUAL(of_din, 8'h00);

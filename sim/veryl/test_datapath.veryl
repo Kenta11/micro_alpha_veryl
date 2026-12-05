@@ -1963,7 +1963,7 @@ module test_datapath_sla {
         $assert(c_if.rbus_msb == 1'b1);
         $assert(c_if.rbus_lower == 8'h61);
         $assert(c_if.abus == 16'hAE61);
-        $assert(c_if.sbus_msb == 1'b1);
+        $assert(c_if.sbus_msb == 1'b0);
         $assert(mm_addr == 16'h0140);
         $assert(mm_dout == 16'h0);
         $assert(of_din == 8'h00);

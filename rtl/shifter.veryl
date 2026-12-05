@@ -12,7 +12,7 @@ module shifter (
     assign {cout, out} = case operation {
         shifter_operation_t::LEFT_LOGICALLY      : {r#in, cin},
         shifter_operation_t::RIGHT_LOGICALLY     : {r#in[0], cin, r#in[15:1]},
-        shifter_operation_t::LEFT_ARITHMETICALLY : {r#in[15], r#in[15], r#in[13:0], cin},
+        shifter_operation_t::LEFT_ARITHMETICALLY : {r#in, cin},
         shifter_operation_t::RIGHT_ARITHMETICALLY: {r#in[0], r#in[15], r#in[15:1]},
         shifter_operation_t::EXTENSION           : {r#in[7], r#in[7] repeat 8, r#in[7:0]},
         shifter_operation_t::SWAP                : {1'b0, r#in[7:0], r#in[15:8]},
