@@ -423,7 +423,7 @@ module test_controler_al {
         $assert(c_if.set_fsr == 1'b0);
         $assert(c_if.set_pc == 1'b0);
         $assert(c_if.literal == 16'hFE00);
-        $assert(c_if.flags == 4'b1001);
+        $assert(c_if.flags == 4'b1000);
         $assert(c_if.cin == 1'b0);
         $assert(c_if.inbus_valid == 1'b0);
         $assert(cm_addr == 12'h000);
@@ -446,7 +446,7 @@ module test_controler_al {
         $assert(c_if.set_fsr == 1'b0);
         $assert(c_if.set_pc == 1'b0);
         $assert(c_if.literal == 16'hFE00);
-        $assert(c_if.flags == 4'b1001);
+        $assert(c_if.flags == 4'b1000);
         $assert(c_if.cin == 1'b0);
         $assert(c_if.inbus_valid == 1'b0);
         $assert(cm_addr == 12'h000);
@@ -469,7 +469,7 @@ module test_controler_al {
         $assert(c_if.set_fsr == 1'b0);
         $assert(c_if.set_pc == 1'b0);
         $assert(c_if.literal == 16'hFE00);
-        $assert(c_if.flags == 4'b1001);
+        $assert(c_if.flags == 4'b1000);
         $assert(c_if.cin == 1'b0);
         $assert(c_if.inbus_valid == 1'b0);
         $assert(cm_addr == 12'h001);
@@ -492,7 +492,7 @@ module test_controler_al {
         $assert(c_if.set_fsr == 1'b0);
         $assert(c_if.set_pc == 1'b0);
         $assert(c_if.literal == 16'hFE00);
-        $assert(c_if.flags == 4'b1001);
+        $assert(c_if.flags == 4'b1000);
         $assert(c_if.cin == 1'b0);
         $assert(c_if.inbus_valid == 1'b0);
         $assert(cm_addr == 12'h001);
@@ -515,7 +515,7 @@ module test_controler_al {
         $assert(c_if.set_fsr == 1'b0);
         $assert(c_if.set_pc == 1'b0);
         $assert(c_if.literal == 16'hFE00);
-        $assert(c_if.flags == 4'b1001);
+        $assert(c_if.flags == 4'b1000);
         $assert(c_if.cin == 1'b0);
         $assert(c_if.inbus_valid == 1'b0);
         $assert(cm_addr == 12'h001);

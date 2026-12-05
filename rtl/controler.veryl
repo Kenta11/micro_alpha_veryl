@@ -419,8 +419,8 @@ module controler #(
     assign flag_ov = case c_if.shifter_operation {
         shifter_operation_t::LEFT_ARITHMETICALLY: c_if.abus[15] ^ c_if.sbus_msb,
         default                                 : case al_ {
-            alu_operation_t::ADD: (c_if.lbus_msb == c_if.rbus_msb) ^ c_if.abus[15],
-            alu_operation_t::SUB: (c_if.lbus_msb | (~c_if.rbus_msb) | c_if.abus[15]) | ((~c_if.lbus_msb) | c_if.rbus_msb | (~c_if.abus[15])),
+            alu_operation_t::ADD: (c_if.lbus_msb & c_if.rbus_msb & (~c_if.abus[15])) | ((~c_if.lbus_msb) & (~c_if.rbus_msb) & c_if.abus[15]),
+            alu_operation_t::SUB: (c_if.lbus_msb & (~c_if.rbus_msb) & c_if.abus[15]) | ((~c_if.lbus_msb) & c_if.rbus_msb & (~c_if.abus[15])),
             default             : flags[FLAG_INDEX_OV],
         },
     };
