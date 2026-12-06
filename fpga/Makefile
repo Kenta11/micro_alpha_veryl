@@ -34,7 +34,7 @@ $(C_OBJECT): $(C_SOURCE)
 	rm1masm $< -o $@
 
 $(C_SOURCE):
-	curl -s http://www.ced.is.utsunomiya-u.ac.jp/lecture/2025/jikkenb/micro/chap5/MICROONE | iconv -f sjis -t utf8 | tr -d "\32" > $@
+	curl -s http://www.ced.is.utsunomiya-u.ac.jp/lecture/2026/jikkenb/micro/chap5/MICROONE | iconv -f sjis -t utf8 | tr -d "\32" > $@
 
 vivado/$(BOARD):
 	vivado -mode tcl -source $(SCRIPT)
