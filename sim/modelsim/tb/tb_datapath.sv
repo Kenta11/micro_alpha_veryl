@@ -110,7 +110,7 @@ module tb_datapath;
       `CHECK_EQUAL(c_if.rbus_lower, 8'h0);
       `CHECK_EQUAL(c_if.abus, 16'hBEEF);
       `CHECK_EQUAL(c_if.sbus_msb, 1'b1);
-      `CHECK_EQUAL(mm_addr, 16'h0140);
+      `CHECK_EQUAL(mm_addr, 16'h0000);
       `CHECK_EQUAL(mm_dout, 16'hBEEF);
       `CHECK_EQUAL(of_din, 8'hEF);
     end
@@ -133,7 +133,7 @@ module tb_datapath;
       `CHECK_EQUAL(c_if.rbus_lower, 8'h0);
       `CHECK_EQUAL(c_if.abus, 16'h8);
       `CHECK_EQUAL(c_if.sbus_msb, 1'b0);
-      `CHECK_EQUAL(mm_addr, 16'h0140);
+      `CHECK_EQUAL(mm_addr, 16'h0000);
       `CHECK_EQUAL(mm_dout, 16'h8);
       `CHECK_EQUAL(of_din, 8'h08);
     end
@@ -156,7 +156,7 @@ module tb_datapath;
       `CHECK_EQUAL(c_if.rbus_lower, 8'h0);
       `CHECK_EQUAL(c_if.abus, 16'h4);
       `CHECK_EQUAL(c_if.sbus_msb, 1'b0);
-      `CHECK_EQUAL(mm_addr, 16'h0140);
+      `CHECK_EQUAL(mm_addr, 16'h0000);
       `CHECK_EQUAL(mm_dout, 16'h4);
       `CHECK_EQUAL(of_din, 8'h04);
     end
@@ -179,7 +179,7 @@ module tb_datapath;
       `CHECK_EQUAL(c_if.rbus_lower, 8'h0);
       `CHECK_EQUAL(c_if.abus, 16'h2);
       `CHECK_EQUAL(c_if.sbus_msb, 1'b0);
-      `CHECK_EQUAL(mm_addr, 16'h0140);
+      `CHECK_EQUAL(mm_addr, 16'h0000);
       `CHECK_EQUAL(mm_dout, 16'h2);
       `CHECK_EQUAL(of_din, 8'h02);
     end
@@ -202,7 +202,7 @@ module tb_datapath;
       `CHECK_EQUAL(c_if.rbus_lower, 8'h0);
       `CHECK_EQUAL(c_if.abus, 16'h1);
       `CHECK_EQUAL(c_if.sbus_msb, 1'b0);
-      `CHECK_EQUAL(mm_addr, 16'h0140);
+      `CHECK_EQUAL(mm_addr, 16'h0000);
       `CHECK_EQUAL(mm_dout, 16'h1);
       `CHECK_EQUAL(of_din, 8'h01);
     end
@@ -227,7 +227,7 @@ module tb_datapath;
       `CHECK_EQUAL(c_if.rbus_lower, 8'h0);
       `CHECK_EQUAL(c_if.abus, 16'hBEEF);
       `CHECK_EQUAL(c_if.sbus_msb, 1'b1);
-      `CHECK_EQUAL(mm_addr, 16'h0140);
+      `CHECK_EQUAL(mm_addr, 16'h0000);
       `CHECK_EQUAL(mm_dout, 16'hBEEF);
       `CHECK_EQUAL(of_din, 8'hEF);
     end
@@ -252,7 +252,7 @@ module tb_datapath;
       `CHECK_EQUAL(c_if.rbus_lower, 8'h0);
       `CHECK_EQUAL(c_if.abus, 16'hBEEF);
       `CHECK_EQUAL(c_if.sbus_msb, 1'b1);
-      `CHECK_EQUAL(mm_addr, 16'h0140);
+      `CHECK_EQUAL(mm_addr, 16'h0000);
       `CHECK_EQUAL(mm_dout, 16'hBEEF);
       `CHECK_EQUAL(of_din, 8'hEF);
     end
@@ -277,7 +277,7 @@ module tb_datapath;
       `CHECK_EQUAL(c_if.rbus_lower, 8'h0);
       `CHECK_EQUAL(c_if.abus, 16'hBEEF);
       `CHECK_EQUAL(c_if.sbus_msb, 1'b1);
-      `CHECK_EQUAL(mm_addr, 16'h0140);
+      `CHECK_EQUAL(mm_addr, 16'h0000);
       `CHECK_EQUAL(mm_dout, 16'hBEEF);
       `CHECK_EQUAL(of_din, 8'hEF);
     end
@@ -302,7 +302,7 @@ module tb_datapath;
       `CHECK_EQUAL(c_if.rbus_lower, 8'h0);
       `CHECK_EQUAL(c_if.abus, 16'hBEEF);
       `CHECK_EQUAL(c_if.sbus_msb, 1'b1);
-      `CHECK_EQUAL(mm_addr, 16'h0140);
+      `CHECK_EQUAL(mm_addr, 16'h0000);
       `CHECK_EQUAL(mm_dout, 16'hBEEF);
       `CHECK_EQUAL(of_din, 8'hEF);
     end
@@ -327,7 +327,7 @@ module tb_datapath;
       `CHECK_EQUAL(c_if.rbus_lower, 8'h0);
       `CHECK_EQUAL(c_if.abus, 16'hBEEF);
       `CHECK_EQUAL(c_if.sbus_msb, 1'b1);
-      `CHECK_EQUAL(mm_addr, 16'h0140);
+      `CHECK_EQUAL(mm_addr, 16'h0000);
       `CHECK_EQUAL(mm_dout, 16'hBEEF);
       `CHECK_EQUAL(of_din, 8'hEF);
     end
@@ -352,7 +352,7 @@ module tb_datapath;
       `CHECK_EQUAL(c_if.rbus_lower, 8'h0);
       `CHECK_EQUAL(c_if.abus, 16'hBEEF);
       `CHECK_EQUAL(c_if.sbus_msb, 1'b1);
-      `CHECK_EQUAL(mm_addr, 16'h0140);
+      `CHECK_EQUAL(mm_addr, 16'h0000);
       `CHECK_EQUAL(mm_dout, 16'hBEEF);
       `CHECK_EQUAL(of_din, 8'hEF);
     end
@@ -377,7 +377,7 @@ module tb_datapath;
       `CHECK_EQUAL(c_if.rbus_lower, 8'h0);
       `CHECK_EQUAL(c_if.abus, 16'hBEEF);
       `CHECK_EQUAL(c_if.sbus_msb, 1'h1);
-      `CHECK_EQUAL(mm_addr, 16'h0140);
+      `CHECK_EQUAL(mm_addr, 16'h0000);
       `CHECK_EQUAL(mm_dout, 16'hBEEF);
       `CHECK_EQUAL(of_din, 8'hEF);
     end
@@ -402,7 +402,7 @@ module tb_datapath;
       `CHECK_EQUAL(c_if.rbus_lower, 8'h0);
       `CHECK_EQUAL(c_if.abus, 16'hBEEF);
       `CHECK_EQUAL(c_if.sbus_msb, 1'b1);
-      `CHECK_EQUAL(mm_addr, 16'h0140);
+      `CHECK_EQUAL(mm_addr, 16'h0000);
       `CHECK_EQUAL(mm_dout, 16'hBEEF);
       `CHECK_EQUAL(of_din, 8'hEF);
     end
@@ -426,7 +426,7 @@ module tb_datapath;
       `CHECK_EQUAL(c_if.rbus_lower, 8'hEF);
       `CHECK_EQUAL(c_if.abus, 16'hBEEF);
       `CHECK_EQUAL(c_if.sbus_msb, 1'b1);
-      `CHECK_EQUAL(mm_addr, 16'h0140);
+      `CHECK_EQUAL(mm_addr, 16'h0000);
       `CHECK_EQUAL(mm_dout, 16'h0);
       `CHECK_EQUAL(of_din, 8'h00);
     end
@@ -450,7 +450,7 @@ module tb_datapath;
       `CHECK_EQUAL(c_if.rbus_lower, 8'hEF);
       `CHECK_EQUAL(c_if.abus, 16'hBEEF);
       `CHECK_EQUAL(c_if.sbus_msb, 1'b1);
-      `CHECK_EQUAL(mm_addr, 16'h0140);
+      `CHECK_EQUAL(mm_addr, 16'h0000);
       `CHECK_EQUAL(mm_dout, 16'h0);
       `CHECK_EQUAL(of_din, 8'h00);
     end
@@ -487,7 +487,7 @@ module tb_datapath;
       `CHECK_EQUAL(c_if.rbus_lower, 8'h0);
       `CHECK_EQUAL(c_if.abus, 16'hBEEF);
       `CHECK_EQUAL(c_if.sbus_msb, 1'b1);
-      `CHECK_EQUAL(mm_addr, 16'h0140);
+      `CHECK_EQUAL(mm_addr, 16'h0000);
       `CHECK_EQUAL(mm_dout, 16'hBEEF);
       `CHECK_EQUAL(of_din, 8'hEF);
     end
@@ -524,7 +524,7 @@ module tb_datapath;
       `CHECK_EQUAL(c_if.rbus_lower, 8'h0);
       `CHECK_EQUAL(c_if.abus, 16'hBEEF);
       `CHECK_EQUAL(c_if.sbus_msb, 1'b1);
-      `CHECK_EQUAL(mm_addr, 16'h0140);
+      `CHECK_EQUAL(mm_addr, 16'h0000);
       `CHECK_EQUAL(mm_dout, 16'hBEEF);
       `CHECK_EQUAL(of_din, 8'hEF);
     end
@@ -543,7 +543,7 @@ module tb_datapath;
       `CHECK_EQUAL(c_if.rbus_lower, 8'h00);
       `CHECK_EQUAL(c_if.abus, 16'h00FF);
       `CHECK_EQUAL(c_if.sbus_msb, 1'b0);
-      `CHECK_EQUAL(mm_addr, 16'h0140);
+      `CHECK_EQUAL(mm_addr, 16'h0000);
       `CHECK_EQUAL(mm_dout, 16'h00FF);
       `CHECK_EQUAL(of_din, 8'hFF);
     end
@@ -574,7 +574,7 @@ module tb_datapath;
       `CHECK_EQUAL(c_if.rbus_lower, 8'hd5);
       `CHECK_EQUAL(c_if.abus, 16'h4eb5);
       `CHECK_EQUAL(c_if.sbus_msb, 1'b0);
-      `CHECK_EQUAL(mm_addr, 16'h0140);
+      `CHECK_EQUAL(mm_addr, 16'h0000);
       `CHECK_EQUAL(mm_dout, 16'h79E0);
       `CHECK_EQUAL(of_din, 8'hE0);
     end
@@ -605,7 +605,7 @@ module tb_datapath;
       `CHECK_EQUAL(c_if.rbus_lower, 8'hBE);
       `CHECK_EQUAL(c_if.abus, 16'h212A);
       `CHECK_EQUAL(c_if.sbus_msb, 1'b0);
-      `CHECK_EQUAL(mm_addr, 16'h0140);
+      `CHECK_EQUAL(mm_addr, 16'h0000);
       `CHECK_EQUAL(mm_dout, 16'h54E8);
       `CHECK_EQUAL(of_din, 8'hE8);
     end
@@ -636,7 +636,7 @@ module tb_datapath;
       `CHECK_EQUAL(c_if.rbus_lower, 8'hF6);
       `CHECK_EQUAL(c_if.abus, 16'h8086);
       `CHECK_EQUAL(c_if.sbus_msb, 1'b1);
-      `CHECK_EQUAL(mm_addr, 16'h0140);
+      `CHECK_EQUAL(mm_addr, 16'h0000);
       `CHECK_EQUAL(mm_dout, 16'h8986);
       `CHECK_EQUAL(of_din, 8'h86);
     end
@@ -667,7 +667,7 @@ module tb_datapath;
       `CHECK_EQUAL(c_if.rbus_lower, 8'hEB);
       `CHECK_EQUAL(c_if.abus, 16'hBFEF);
       `CHECK_EQUAL(c_if.sbus_msb, 1'b1);
-      `CHECK_EQUAL(mm_addr, 16'h0140);
+      `CHECK_EQUAL(mm_addr, 16'h0000);
       `CHECK_EQUAL(mm_dout, 16'h1F87);
       `CHECK_EQUAL(of_din, 8'h87);
     end
@@ -698,7 +698,7 @@ module tb_datapath;
       `CHECK_EQUAL(c_if.rbus_lower, 8'h82);
       `CHECK_EQUAL(c_if.abus, 16'h95E4);
       `CHECK_EQUAL(c_if.sbus_msb, 1'b1);
-      `CHECK_EQUAL(mm_addr, 16'h0140);
+      `CHECK_EQUAL(mm_addr, 16'h0000);
       `CHECK_EQUAL(mm_dout, 16'h1166);
       `CHECK_EQUAL(of_din, 8'h66);
     end
@@ -717,7 +717,7 @@ module tb_datapath;
       `CHECK_EQUAL(c_if.rbus_lower, 8'hB0);
       `CHECK_EQUAL(c_if.abus, 16'hC7B0);
       `CHECK_EQUAL(c_if.sbus_msb, 1'b1);
-      `CHECK_EQUAL(mm_addr, 16'h0140);
+      `CHECK_EQUAL(mm_addr, 16'h0000);
       `CHECK_EQUAL(mm_dout, 16'h0);
       `CHECK_EQUAL(of_din, 8'h00);
     end
@@ -736,7 +736,7 @@ module tb_datapath;
       `CHECK_EQUAL(c_if.rbus_lower, 8'h17);
       `CHECK_EQUAL(c_if.abus, 16'hA517);
       `CHECK_EQUAL(c_if.sbus_msb, 1'b0);
-      `CHECK_EQUAL(mm_addr, 16'h0140);
+      `CHECK_EQUAL(mm_addr, 16'h0000);
       `CHECK_EQUAL(mm_dout, 16'h0);
       `CHECK_EQUAL(of_din, 8'h00);
     end
@@ -755,7 +755,7 @@ module tb_datapath;
       `CHECK_EQUAL(c_if.rbus_lower, 8'h61);
       `CHECK_EQUAL(c_if.abus, 16'hAE61);
       `CHECK_EQUAL(c_if.sbus_msb, 1'b0);
-      `CHECK_EQUAL(mm_addr, 16'h0140);
+      `CHECK_EQUAL(mm_addr, 16'h0000);
       `CHECK_EQUAL(mm_dout, 16'h0);
       `CHECK_EQUAL(of_din, 8'h00);
     end
@@ -774,7 +774,7 @@ module tb_datapath;
       `CHECK_EQUAL(c_if.rbus_lower, 8'h93);
       `CHECK_EQUAL(c_if.abus, 16'h5393);
       `CHECK_EQUAL(c_if.sbus_msb, 1'b0);
-      `CHECK_EQUAL(mm_addr, 16'h0140);
+      `CHECK_EQUAL(mm_addr, 16'h0000);
       `CHECK_EQUAL(mm_dout, 16'h0);
       `CHECK_EQUAL(of_din, 8'h00);
     end
@@ -793,7 +793,7 @@ module tb_datapath;
       `CHECK_EQUAL(c_if.rbus_lower, 8'hD5);
       `CHECK_EQUAL(c_if.abus, 16'h32D5);
       `CHECK_EQUAL(c_if.sbus_msb, 1'b1);
-      `CHECK_EQUAL(mm_addr, 16'h0140);
+      `CHECK_EQUAL(mm_addr, 16'h0000);
       `CHECK_EQUAL(mm_dout, 16'h0);
       `CHECK_EQUAL(of_din, 8'h00);
     end
@@ -812,7 +812,7 @@ module tb_datapath;
       `CHECK_EQUAL(c_if.rbus_lower, 8'hC2);
       `CHECK_EQUAL(c_if.abus, 16'h1BC2);
       `CHECK_EQUAL(c_if.sbus_msb, 1'b1);
-      `CHECK_EQUAL(mm_addr, 16'h0140);
+      `CHECK_EQUAL(mm_addr, 16'h0000);
       `CHECK_EQUAL(mm_dout, 16'h0);
       `CHECK_EQUAL(of_din, 8'h00);
     end

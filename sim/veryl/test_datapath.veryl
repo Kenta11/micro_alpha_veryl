@@ -144,7 +144,7 @@ module test_datapath_ir {
         $assert(c_if.rbus_lower == 8'h0);
         $assert(c_if.abus == 16'hBEEF);
         $assert(c_if.sbus_msb == 1'b1);
-        $assert(mm_addr == 16'h0140);
+        $assert(mm_addr == 16'h0000);
         $assert(mm_dout == 16'hBEEF);
         $assert(of_din == 8'hEF);
 
@@ -214,7 +214,7 @@ module test_datapath_flag_zer {
         $assert(c_if.rbus_lower == 8'h0);
         $assert(c_if.abus == 16'h8);
         $assert(c_if.sbus_msb == 1'b0);
-        $assert(mm_addr == 16'h0140);
+        $assert(mm_addr == 16'h0000);
         $assert(mm_dout == 16'h8);
         $assert(of_din == 8'h08);
 
@@ -284,7 +284,7 @@ module test_datapath_flag_neg {
         $assert(c_if.rbus_lower == 8'h0);
         $assert(c_if.abus == 16'h4);
         $assert(c_if.sbus_msb == 1'b0);
-        $assert(mm_addr == 16'h0140);
+        $assert(mm_addr == 16'h0000);
         $assert(mm_dout == 16'h4);
         $assert(of_din == 8'h04);
 
@@ -354,7 +354,7 @@ module test_datapath_flag_cry {
         $assert(c_if.rbus_lower == 8'h0);
         $assert(c_if.abus == 16'h2);
         $assert(c_if.sbus_msb == 1'b0);
-        $assert(mm_addr == 16'h0140);
+        $assert(mm_addr == 16'h0000);
         $assert(mm_dout == 16'h2);
         $assert(of_din == 8'h02);
 
@@ -424,7 +424,7 @@ module test_datapath_flag_ov {
         $assert(c_if.rbus_lower == 8'h0);
         $assert(c_if.abus == 16'h1);
         $assert(c_if.sbus_msb == 1'b0);
-        $assert(mm_addr == 16'h0140);
+        $assert(mm_addr == 16'h0000);
         $assert(mm_dout == 16'h1);
         $assert(of_din == 8'h01);
 
@@ -496,7 +496,7 @@ module test_datapath_gpr0 {
         $assert(c_if.rbus_lower == 8'h0);
         $assert(c_if.abus == 16'hBEEF);
         $assert(c_if.sbus_msb == 1'b1);
-        $assert(mm_addr == 16'h0140);
+        $assert(mm_addr == 16'h0000);
         $assert(mm_dout == 16'hBEEF);
         $assert(of_din == 8'hEF);
 
@@ -568,7 +568,7 @@ module test_datapath_gpr1 {
         $assert(c_if.rbus_lower == 8'h0);
         $assert(c_if.abus == 16'hBEEF);
         $assert(c_if.sbus_msb == 1'b1);
-        $assert(mm_addr == 16'h0140);
+        $assert(mm_addr == 16'h0000);
         $assert(mm_dout == 16'hBEEF);
         $assert(of_din == 8'hEF);
 
@@ -640,7 +640,7 @@ module test_datapath_gpr2 {
         $assert(c_if.rbus_lower == 8'h0);
         $assert(c_if.abus == 16'hBEEF);
         $assert(c_if.sbus_msb == 1'b1);
-        $assert(mm_addr == 16'h0140);
+        $assert(mm_addr == 16'h0000);
         $assert(mm_dout == 16'hBEEF);
         $assert(of_din == 8'hEF);
 
@@ -712,7 +712,7 @@ module test_datapath_gpr3 {
         $assert(c_if.rbus_lower == 8'h0);
         $assert(c_if.abus == 16'hBEEF);
         $assert(c_if.sbus_msb == 1'b1);
-        $assert(mm_addr == 16'h0140);
+        $assert(mm_addr == 16'h0000);
         $assert(mm_dout == 16'hBEEF);
         $assert(of_din == 8'hEF);
 
@@ -784,7 +784,7 @@ module test_datapath_gpr4 {
         $assert(c_if.rbus_lower == 8'h0);
         $assert(c_if.abus == 16'hBEEF);
         $assert(c_if.sbus_msb == 1'b1);
-        $assert(mm_addr == 16'h0140);
+        $assert(mm_addr == 16'h0000);
         $assert(mm_dout == 16'hBEEF);
         $assert(of_din == 8'hEF);
 
@@ -856,7 +856,7 @@ module test_datapath_gpr5 {
         $assert(c_if.rbus_lower == 8'h0);
         $assert(c_if.abus == 16'hBEEF);
         $assert(c_if.sbus_msb == 1'b1);
-        $assert(mm_addr == 16'h0140);
+        $assert(mm_addr == 16'h0000);
         $assert(mm_dout == 16'hBEEF);
         $assert(of_din == 8'hEF);
 
@@ -928,7 +928,7 @@ module test_datapath_gpr6 {
         $assert(c_if.rbus_lower == 8'h0);
         $assert(c_if.abus == 16'hBEEF);
         $assert(c_if.sbus_msb == 1'h1);
-        $assert(mm_addr == 16'h0140);
+        $assert(mm_addr == 16'h0000);
         $assert(mm_dout == 16'hBEEF);
         $assert(of_din == 8'hEF);
 
@@ -1000,7 +1000,7 @@ module test_datapath_gpr7 {
         $assert(c_if.rbus_lower == 8'h0);
         $assert(c_if.abus == 16'hBEEF);
         $assert(c_if.sbus_msb == 1'b1);
-        $assert(mm_addr == 16'h0140);
+        $assert(mm_addr == 16'h0000);
         $assert(mm_dout == 16'hBEEF);
         $assert(of_din == 8'hEF);
 
@@ -1071,7 +1071,7 @@ module test_datapath_ra {
         $assert(c_if.rbus_lower == 8'hEF);
         $assert(c_if.abus == 16'hBEEF);
         $assert(c_if.sbus_msb == 1'b1);
-        $assert(mm_addr == 16'h0140);
+        $assert(mm_addr == 16'h0000);
         $assert(mm_dout == 16'h0);
         $assert(of_din == 8'h00);
 
@@ -1142,7 +1142,7 @@ module test_datapath_rap {
         $assert(c_if.rbus_lower == 8'hEF);
         $assert(c_if.abus == 16'hBEEF);
         $assert(c_if.sbus_msb == 1'b1);
-        $assert(mm_addr == 16'h0140);
+        $assert(mm_addr == 16'h0000);
         $assert(mm_dout == 16'h0);
         $assert(of_din == 8'h00);
 
@@ -1226,7 +1226,7 @@ module test_datapath_rb {
         $assert(c_if.rbus_lower == 8'h0);
         $assert(c_if.abus == 16'hBEEF);
         $assert(c_if.sbus_msb == 1'b1);
-        $assert(mm_addr == 16'h0140);
+        $assert(mm_addr == 16'h0000);
         $assert(mm_dout == 16'hBEEF);
         $assert(of_din == 8'hEF);
 
@@ -1310,7 +1310,7 @@ module test_datapath_rbp {
         $assert(c_if.rbus_lower == 8'h0);
         $assert(c_if.abus == 16'hBEEF);
         $assert(c_if.sbus_msb == 1'b1);
-        $assert(mm_addr == 16'h0140);
+        $assert(mm_addr == 16'h0000);
         $assert(mm_dout == 16'hBEEF);
         $assert(of_din == 8'hEF);
 
@@ -1376,7 +1376,7 @@ module test_datapath_io {
         $assert(c_if.rbus_lower == 8'h00);
         $assert(c_if.abus == 16'h00FF);
         $assert(c_if.sbus_msb == 1'b0);
-        $assert(mm_addr == 16'h0140);
+        $assert(mm_addr == 16'h0000);
         $assert(mm_dout == 16'h00FF);
         $assert(of_din == 8'hFF);
 
@@ -1454,7 +1454,7 @@ module test_datapath_add {
         $assert(c_if.rbus_lower == 8'hd5);
         $assert(c_if.abus == 16'h4eb5);
         $assert(c_if.sbus_msb == 1'b0);
-        $assert(mm_addr == 16'h0140);
+        $assert(mm_addr == 16'h0000);
         $assert(mm_dout == 16'h79E0);
         $assert(of_din == 8'hE0);
 
@@ -1532,7 +1532,7 @@ module test_datapath_sub {
         $assert(c_if.rbus_lower == 8'hBE);
         $assert(c_if.abus == 16'h212A);
         $assert(c_if.sbus_msb == 1'b0);
-        $assert(mm_addr == 16'h0140);
+        $assert(mm_addr == 16'h0000);
         $assert(mm_dout == 16'h54E8);
         $assert(of_din == 8'hE8);
 
@@ -1610,7 +1610,7 @@ module test_datapath_and {
         $assert(c_if.rbus_lower == 8'hF6);
         $assert(c_if.abus == 16'h8086);
         $assert(c_if.sbus_msb == 1'b1);
-        $assert(mm_addr == 16'h0140);
+        $assert(mm_addr == 16'h0000);
         $assert(mm_dout == 16'h8986);
         $assert(of_din == 8'h86);
 
@@ -1688,7 +1688,7 @@ module test_datapath_or {
         $assert(c_if.rbus_lower == 8'hEB);
         $assert(c_if.abus == 16'hBFEF);
         $assert(c_if.sbus_msb == 1'b1);
-        $assert(mm_addr == 16'h0140);
+        $assert(mm_addr == 16'h0000);
         $assert(mm_dout == 16'h1F87);
         $assert(of_din == 8'h87);
 
@@ -1766,7 +1766,7 @@ module test_datapath_xor {
         $assert(c_if.rbus_lower == 8'h82);
         $assert(c_if.abus == 16'h95E4);
         $assert(c_if.sbus_msb == 1'b1);
-        $assert(mm_addr == 16'h0140);
+        $assert(mm_addr == 16'h0000);
         $assert(mm_dout == 16'h1166);
         $assert(of_din == 8'h66);
 
@@ -1832,7 +1832,7 @@ module test_datapath_sll {
         $assert(c_if.rbus_lower == 8'hB0);
         $assert(c_if.abus == 16'hC7B0);
         $assert(c_if.sbus_msb == 1'b1);
-        $assert(mm_addr == 16'h0140);
+        $assert(mm_addr == 16'h0000);
         $assert(mm_dout == 16'h0);
         $assert(of_din == 8'h00);
 
@@ -1898,7 +1898,7 @@ module test_datapath_srl {
         $assert(c_if.rbus_lower == 8'h17);
         $assert(c_if.abus == 16'hA517);
         $assert(c_if.sbus_msb == 1'b0);
-        $assert(mm_addr == 16'h0140);
+        $assert(mm_addr == 16'h0000);
         $assert(mm_dout == 16'h0);
         $assert(of_din == 8'h00);
 
@@ -1964,7 +1964,7 @@ module test_datapath_sla {
         $assert(c_if.rbus_lower == 8'h61);
         $assert(c_if.abus == 16'hAE61);
         $assert(c_if.sbus_msb == 1'b0);
-        $assert(mm_addr == 16'h0140);
+        $assert(mm_addr == 16'h0000);
         $assert(mm_dout == 16'h0);
         $assert(of_din == 8'h00);
 
@@ -2030,7 +2030,7 @@ module test_datapath_sra {
         $assert(c_if.rbus_lower == 8'h93);
         $assert(c_if.abus == 16'h5393);
         $assert(c_if.sbus_msb == 1'b0);
-        $assert(mm_addr == 16'h0140);
+        $assert(mm_addr == 16'h0000);
         $assert(mm_dout == 16'h0);
         $assert(of_din == 8'h00);
 
@@ -2096,7 +2096,7 @@ module test_datapath_snx {
         $assert(c_if.rbus_lower == 8'hD5);
         $assert(c_if.abus == 16'h32D5);
         $assert(c_if.sbus_msb == 1'b1);
-        $assert(mm_addr == 16'h0140);
+        $assert(mm_addr == 16'h0000);
         $assert(mm_dout == 16'h0);
         $assert(of_din == 8'h00);
 
@@ -2162,7 +2162,7 @@ module test_datapath_swap {
         $assert(c_if.rbus_lower == 8'hC2);
         $assert(c_if.abus == 16'h1BC2);
         $assert(c_if.sbus_msb == 1'b1);
-        $assert(mm_addr == 16'h0140);
+        $assert(mm_addr == 16'h0000);
         $assert(mm_dout == 16'h0);
         $assert(of_din == 8'h00);
 

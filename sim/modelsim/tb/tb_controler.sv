@@ -2723,5 +2723,5 @@ module tb_control;
 
   `WATCHDOG(1ms);
 
-  micro_alpha_veryl_controler dut(.*);
+  micro_alpha_veryl_controler #(.ENTRY_POINT(12'h000)) dut(.*);
 endmodule
