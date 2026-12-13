@@ -4,9 +4,7 @@ A Veryl port of [MICRO-alpha](https://github.com/Kenta11/micro-alpha).
 
 ## About
 
-MICRO-alpha is a CISC implementation.
-It is the tiny microprogram-controlled computer for educational purposes.
-It runs all MICRO-1 control programs and machine programs.
+MICRO-alpha is a CISC implementation. It is the tiny microprogram-controlled computer for educational purposes. It runs all MICRO-1 control programs and machine programs.
 
 ## Features
 
@@ -28,14 +26,17 @@ It runs all MICRO-1 control programs and machine programs.
 ### Environment
 
 - OS: Linux
-- Xilinx Vivado 2022.1
-- GNU Make
+- Xilinx Vivado 2025.2
 
 ### Usage
 
 - Supported FPGA board
   - [Arty A7-100](https://digilent.com/reference/programmable-logic/arty-a7/start)
   - [Basys 3](https://digilent.com/reference/programmable-logic/basys-3/start) (**NOTE: Due to lack of resources, control and main memory are limited to 512 bytes and 1024 bytes respectively**)
+
+```console
+make -C fpga/board/arty-a7-100
+```
 
 ## Reference
 

@@ -1,11 +1,11 @@
-.PHONY: all check clean
+BOARDS := $(dir $(wildcard fpga/board/*/Makefile))
 
-all:
-	$(MAKE) -C fpga
+.PHONY: check clean
 
 check:
 	veryl test
 
 clean:
-	$(MAKE) clean -C fpga
+	for b in $(BOARDS); do $(MAKE) -C $$b clean || exit 1; done
+	$(MAKE) -C sim/modelsim clean
 	$(RM) -rf dependencies *.f target

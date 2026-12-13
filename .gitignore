@@ -3,9 +3,12 @@
 /dependencies
 *.f
 
-fpga/*.jou
-fpga/*.log
-fpga/vivado/
+fpga/board/*/*.jou
+fpga/board/*/*.log
+fpga/board/*/vivado/
+fpga/board/*/.Xil/
+fpga/board/*/*.coe
+fpga/board/*/dependencies/
 fpga/MICROONE
 fpga/MICROONE.o
 fpga/machine_program

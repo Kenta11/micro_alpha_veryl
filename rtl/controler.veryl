@@ -1,5 +1,5 @@
 module controler #(
-    param ENTRY_POINT: logic<12> = 0,
+    param ENTRY_POINT: micro1_control_address_t = 12'h101,
 ) (
     clk     : input   clock                   ,
     rst     : input   reset                   ,

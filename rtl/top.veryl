@@ -28,7 +28,10 @@ module top (
     var of_we   : logic                      ;
 
     // modules
-    inst cpu: micro_alpha (
+    inst cpu: micro_alpha #(
+        CONTROL_ENTRY_POINT: 12'h101 ,
+        MACHINE_ENTRY_POINT: 16'h0140,
+    ) (
         clk     : clk_in  ,
         rst     : rst_in  ,
         cm_addr : cm_addr ,

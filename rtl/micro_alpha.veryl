@@ -1,4 +1,7 @@
-module micro_alpha (
+module micro_alpha #(
+    param CONTROL_ENTRY_POINT: micro1_control_address_t = 12'h101 ,
+    param MACHINE_ENTRY_POINT: micro1_machine_address_t = 16'h0140,
+) (
     clk     : input  clock                      ,
     rst     : input  reset                      ,
     cm_addr : output micro1_control_address_t   ,
@@ -25,7 +28,7 @@ module micro_alpha (
 
     // modules
     inst controler0: controler #(
-        ENTRY_POINT: 12'h101,
+        ENTRY_POINT: CONTROL_ENTRY_POINT,
     ) (
         clk     : clk     ,
         rst     : rst     ,
@@ -41,7 +44,9 @@ module micro_alpha (
         led_ov  : led_ov  ,
     );
 
-    inst datapath0: datapath (
+    inst datapath0: datapath #(
+        ENTRY_POINT: MACHINE_ENTRY_POINT,
+    ) (
         clk    : clk    ,
         rst    : rst    ,
         c_if   : c_if   ,

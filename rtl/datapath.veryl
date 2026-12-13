@@ -1,5 +1,5 @@
 module datapath #(
-    param ENTRY_POINT: logic<16> = 16'h0140,
+    param ENTRY_POINT: micro1_machine_address_t = 16'h0140,
 ) (
     clk    : input   clock                      ,
     rst    : input   reset                      ,
@@ -113,7 +113,7 @@ module datapath #(
 
     always_ff {
         if_reset {
-            pc = CONSTANT_ZERO_16;
+            pc = ENTRY_POINT;
         } else {
             pc = if c_if.set_pc ? sbus : pc;
         }
@@ -129,7 +129,7 @@ module datapath #(
 
     always_ff {
         if_reset {
-            mar = ENTRY_POINT;
+            mar = CONSTANT_ZERO_16;
         } else {
             mar = if c_if.set_mar ? lbus : mar;
         }
